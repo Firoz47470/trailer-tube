@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trailer Tube</title>
+  <link rel="shortcut icon" href="logo.webp" type="image/x-icon">
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      color: #f9d342;
+      background-color: #1f1c2c;
+
+    }
+
+    /* Navbar */
+    .navbar {
+      border-bottom: 2px solid black;
+      display: flex;
+      align-items: center;
+      padding: 10px 20px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    a{
+      text-decoration: none;
+    }
+
+    .logo h2 {
+      font-size: 24px;
+    }
+
+    /* Main content */
+    .main {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    #vid1 h3 {
+      font-size: 28px;
+      color: #0d47a1;
+      margin-bottom: 20px;
+    }
+
+    select {
+      padding: 10px 15px;
+      font-size: 16px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      outline: none;
+      cursor: pointer;
+    }
+
+    select:hover {
+      border-color: #0d47a1;
+    }
+
+    .traileer {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+    }
+
+
+
+    /* Footer */
+    .Footer {
+      border-top: 2px solid black;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+      font-size: 14px;
+      left: 0;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+
+    button {
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 25px;
+      background: #f9d342;
+      color: #1f1c2c;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="navbar">
+    <div class="logo">
+      <img src="logo.webp" alt="logo" width="50" height="50">
+      <a href="index.html"><h2>Trailer Tube</h2></a>
+    </div>
+  </div>
+
+  <div class="main">
+    <div id="vid1">
+      <h3><strong>Available Movie Trailers</strong></h3>
+      <div class="movies" >
+        <button onclick="window.location.href = 'Baahubali.html';">Baahubali</button>
+        <button onclick="window.location.href = 'Coolie.html';">Coolie</button>
+        <button onclick="window.location.href = 'War2.html';">War 2</button>
+        <button onclick="window.location.href = 'Pushpa.html';">Pushpa</button>
+        <button onclick="window.location.href = 'Kalki.html';">Kalki 2898 AD</button>
+      </div>
+      <div class="Footer">
+        <footer>
+          <p>© 2025 Trailer Tube. All rights reserved.</p>
+        </footer>
+      </div>
+
+
+</body>
+
+</html>
